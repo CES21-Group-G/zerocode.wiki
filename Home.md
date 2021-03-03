@@ -9,3 +9,8 @@ We chose this project because...
 > - is the project in a development phase or maintenance/evolution phase?
 > - are there many issues to fix?
 > - etc.
+
+Zero Code is a open source framework to build and automate tests for APIs
+The project is still alive since new issues are being added even in February 2021
+The tecnologies used are mostly JSON and YAML files that are ....
+
